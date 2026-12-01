@@ -1,0 +1,7 @@
+CMD=/app/app cpu
+MEM=100
+CPU=50
+BUDGET=5
+NET=none
+OVERLAY=yes
+USERNS=yes
